@@ -1,0 +1,47 @@
+{
+  "candidateId": "40f09c46-f088-4280-b2b5-2a31c88015e7",
+  "projectId": "ds-vintage-social-club-meets-design-system",
+  "runId": "291a7d12-553c-406f-afa3-e9ee1917cbf0",
+  "conversationId": "d9486290-11a3-4706-9d9f-19646787e6c1",
+  "provenance": {
+    "summary": "Detected from DESIGN.md, README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1780866336001
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "DESIGN.md",
+      "label": "DESIGN.md",
+      "size": 17336,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 12433,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 9199,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 8825,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 8585,
+      "copied": true
+    }
+  ]
+}
